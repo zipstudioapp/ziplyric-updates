@@ -1,5 +1,5 @@
 {
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.2.13/ZipLyrics-Studio-Setup-v1.2.13.exe",
-  "versi": "1.2.13",
-  "catatan": "ZipLyrics-Studio v1.2.13 — Warna lirik Kotak Kata kini persis pratinjau: teks dasar mengikuti warna lirik proyekmu.\r\nKOTAK KATA IKUT WARNA PROYEK: di hasil render, kata-kata di luar kotak kini memakai warna lirik proyekmu (misalnya kuning) persis seperti di pratinjau panggung — tidak lagi berubah putih. Kata yang belum dinyanyikan tampil dalam warna \"belum\", lalu beralih ke warna \"sudah\" setelah dinyanyikan, sama seperti gaya Karaoke. Kotak highlight-nya sendiri tidak berubah: tetap bersudut membulat dengan warna teks sesuai pilihanmu, untuk proyek berotasi maupun tidak."
+  "versi": "1.2.14",
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.2.14/ZipLyrics-Studio-Setup-v1.2.14.exe",
+  "catatan": "ZipLyrics-Studio v1.2.14 — Ekspor gaya Nongol (Neon) kini semirip pratinjau: glow lebih menyala, kata lebih bersih, gerakan lebih hidup.\r\nEKSPOR NONGOL MENYAMAI PRATINJAU: glow neon kata yang sedang dinyanyikan kini lebar dan kuat seperti yang kamu lihat di panggung — tidak lagi hanya pinggiran tipis yang tenggelam di atas video. Kata yang sudah dinyanyikan tampil putih bersih tanpa bingkai gelap, kata yang belum dinyanyikan tidak lagi menempel satu sama lain (spasinya utuh walau berbayang), dan gerakan membesarnya kata aktif kini memantul ringan lalu turun tepat waktu seperti di pratinjau — termasuk kata terakhir baris, yang tidak lagi bertahan menyala setelah bagiannya selesai. Gaya Betebaran ikut menerima perbaikan glow dan kata menetap yang bersih ini."
 }

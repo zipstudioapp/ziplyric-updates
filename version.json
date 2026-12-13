@@ -1,5 +1,5 @@
 {
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.3.19/ZipLyrics-Studio-Setup-v1.3.19.exe",
-  "catatan": "ZipLyrics-Studio v1.3.19\r\n\r\nZLS Motion gelombang 3 — background dan rasa:\r\n- Background video proyek + background berganti per baris.\r\n- Blur sinematik dinamis, warna emosi dingin ke hangat, ornamen Aceh/Minang, duet dua suara, tremor kata kunci.\r\n- Watermark halus, hemat render pratinjau, teaser 7 detik sekali klik.\r\n- Ambience hujan/petir opsional di ekspor + peringatan aksesibilitas teks di HP.",
-  "versi": "1.3.19"
+  "catatan": "ZipLyrics-Studio v1.4.0\r\n\r\nZLS Motion gelombang 4 — workflow dan cuan:\r\n- Preset resep klip: simpan, pakai, hapus gaya favorit sekali klik.\r\n- Antrean render berurutan + bunyi dan kedip judul saat selesai.\r\n- Banding dua template belah dua di pratinjau.\r\n- Tarik lirik, timing, dan pengaturan Motion dari proyek lama.\r\n- 4 template Edisi Kreator: Emas Hitam, Neon Galau, Retro Kaset, Sinema Lebar.\r\n- Intro tanda tangan channel 1 detik, statistik klip lokal, render GPU bila ada (cadangan otomatis), ekspor stiker GIF/WebP 3 detik.",
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.0/ZipLyrics-Studio-Setup-v1.4.0.exe",
+  "versi": "1.4.0"
 }

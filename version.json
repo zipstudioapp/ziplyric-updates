@@ -1,5 +1,5 @@
 {
-  "catatan": "ZipLyrics-Studio v1.3.17\r\n\r\nMenu baru: ZLS Motion — klip lirik sinematik siap Shorts/Reels/TikTok.\r\n- 8 template scene fotorealistik: Bulan Kota, Hujan Kota, Panggung Redup, Orbit Kata, Koridor 3D, Chat Story, Player Musik, Kereta Malam.\r\n- Kamera mengalir terus (Mengalir/Tracking/Orbit/Crane + intensitas), scene per baris, transisi Sapuan Cahaya/Ring/Portal Zoom/Tirai/Campuran.\r\n- Potongan lagu bebas, sapuan karaoke emas, baris sebelumnya redup, zona aman platform.\r\n- Ekspor klip 9:16/4:5/16:9/1:1, 60 fps, mastering sosial BT.709.",
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.3.17/ZipLyrics-Studio-Setup-v1.3.17.exe",
-  "versi": "1.3.17"
+  "versi": "1.3.18",
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.3.18/ZipLyrics-Studio-Setup-v1.3.18.exe",
+  "catatan": "ZipLyrics-Studio v1.3.18\r\n\r\nZLS Motion gelombang 2 — klipnya makin pintar dan hidup:\r\n- Deteksi Chorus Otomatis + Ekspor 3 Klip Sekali Klik (chorus, bridge, baris terkuat, template bergilir).\r\n- Hook teks 2 detik pertama, kata kunci meledak, cover art hidup melayang, beat marker halus.\r\n- 4 template baru: Lebaran, Hujan Desember, Perantau Pulang, Stasiun Malam (total 12).\r\n- Parallax berlapis, cuaca mengikuti lirik (hujan/senja/bintang/salju), refleksi basah, loop mulus buat Shorts.\r\n- Preview bingkai HP ala Shorts + caption & hashtag siap tempel sesuai bahasa lagu."
 }

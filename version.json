@@ -1,5 +1,5 @@
 {
-  "catatan": "ZipLyrics-Studio v1.4.0\r\n\r\nZLS Motion gelombang 4 — workflow dan cuan:\r\n- Preset resep klip: simpan, pakai, hapus gaya favorit sekali klik.\r\n- Antrean render berurutan + bunyi dan kedip judul saat selesai.\r\n- Banding dua template belah dua di pratinjau.\r\n- Tarik lirik, timing, dan pengaturan Motion dari proyek lama.\r\n- 4 template Edisi Kreator: Emas Hitam, Neon Galau, Retro Kaset, Sinema Lebar.\r\n- Intro tanda tangan channel 1 detik, statistik klip lokal, render GPU bila ada (cadangan otomatis), ekspor stiker GIF/WebP 3 detik.",
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.0/ZipLyrics-Studio-Setup-v1.4.0.exe",
-  "versi": "1.4.0"
+  "versi": "1.4.1",
+  "catatan": "ZipLyrics-Studio v1.4.1\r\n\r\nZLS Motion gelombang 5 — mode liar (penutup 45 ide):\r\n- Peta perjalanan perantau: rute kampung ke kota, pin berjalan mengikuti klip.\r\n- Jam berjalan mundur + hitung mundur, polaroid kenangan melayang.\r\n- Tulis tangan di kaca berembun, stasiun perpisahan dengan kereta berangkat.\r\n- Kata kunci retak lalu pecah, langit mengikuti energi baris.\r\n- Layar belah kolaborasi dua template (ikut ekspor), mode hitam putih lirik saja.\r\n- Penutup pertanyaan otomatis ke penonton di 2 detik terakhir (bisa diedit).",
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.1/ZipLyrics-Studio-Setup-v1.4.1.exe"
 }

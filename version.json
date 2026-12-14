@@ -1,5 +1,5 @@
 {
-  "catatan": "ZipLyrics-Studio v1.4.2\r\n\r\nPerbaikan ZLS Motion dari uji lapangan:\r\n- Pratinjau Motion terpisah dari pratinjau proyek dan mengikuti rasio terpilih (9:16, 4:5, 16:9, 1:1), tidak lagi bertumpuk.\r\n- Scene custom: tambah banyak gambar/video sendiri, bergilir per baris.\r\n- Polaroid kenangan bisa memakai banyak foto sendiri.\r\n- Watermark bisa diatur ukuran, font, dan posisinya (termasuk digeser di pratinjau).\r\n- Ambience hujan/petir kini terdengar di pratinjau dan lebih jelas di ekspor.\r\n- Kata kunci retak diperbaiki di posisi aslinya; zona aman platform dihapus.",
-  "versi": "1.4.2",
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.2/ZipLyrics-Studio-Setup-v1.4.2.exe"
+  "versi": "1.4.3",
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.3/ZipLyrics-Studio-Setup-v1.4.3.exe",
+  "catatan": "ZipLyrics-Studio v1.4.3\r\n\r\nZLS Motion makin halus:\r\n- Lirik tidak lagi muncul sebelum vokal masuk; kata masuk mengikuti nyanyian.\r\n- Ambience baru: hujan atap seng, ombak malam, jangkrik sawah, kafe hujan, kereta jauh, api unggun, lonceng angin, kota malam. Hujan lebih lembut, gemuruh petir terasa.\r\n- Font, ukuran, jarak, bayangan, posisi, dan kapital lirik bisa diatur; kata emosi dan kata aktif disorot.\r\n- Quotes sudut otomatis mengikuti tema lirik, bisa ditambah manual.\r\n- Judul pembuka, garis progres, zoom chorus, tombol acak gaya, dan banyak gaya teks baru."
 }

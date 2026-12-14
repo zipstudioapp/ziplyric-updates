@@ -1,5 +1,5 @@
 {
-  "versi": "1.4.1",
-  "catatan": "ZipLyrics-Studio v1.4.1\r\n\r\nZLS Motion gelombang 5 — mode liar (penutup 45 ide):\r\n- Peta perjalanan perantau: rute kampung ke kota, pin berjalan mengikuti klip.\r\n- Jam berjalan mundur + hitung mundur, polaroid kenangan melayang.\r\n- Tulis tangan di kaca berembun, stasiun perpisahan dengan kereta berangkat.\r\n- Kata kunci retak lalu pecah, langit mengikuti energi baris.\r\n- Layar belah kolaborasi dua template (ikut ekspor), mode hitam putih lirik saja.\r\n- Penutup pertanyaan otomatis ke penonton di 2 detik terakhir (bisa diedit).",
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.1/ZipLyrics-Studio-Setup-v1.4.1.exe"
+  "catatan": "ZipLyrics-Studio v1.4.2\r\n\r\nPerbaikan ZLS Motion dari uji lapangan:\r\n- Pratinjau Motion terpisah dari pratinjau proyek dan mengikuti rasio terpilih (9:16, 4:5, 16:9, 1:1), tidak lagi bertumpuk.\r\n- Scene custom: tambah banyak gambar/video sendiri, bergilir per baris.\r\n- Polaroid kenangan bisa memakai banyak foto sendiri.\r\n- Watermark bisa diatur ukuran, font, dan posisinya (termasuk digeser di pratinjau).\r\n- Ambience hujan/petir kini terdengar di pratinjau dan lebih jelas di ekspor.\r\n- Kata kunci retak diperbaiki di posisi aslinya; zona aman platform dihapus.",
+  "versi": "1.4.2",
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.2/ZipLyrics-Studio-Setup-v1.4.2.exe"
 }

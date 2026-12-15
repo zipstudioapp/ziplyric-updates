@@ -1,5 +1,5 @@
 {
-  "versi": "1.4.3",
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.3/ZipLyrics-Studio-Setup-v1.4.3.exe",
-  "catatan": "ZipLyrics-Studio v1.4.3\r\n\r\nZLS Motion makin halus:\r\n- Lirik tidak lagi muncul sebelum vokal masuk; kata masuk mengikuti nyanyian.\r\n- Ambience baru: hujan atap seng, ombak malam, jangkrik sawah, kafe hujan, kereta jauh, api unggun, lonceng angin, kota malam. Hujan lebih lembut, gemuruh petir terasa.\r\n- Font, ukuran, jarak, bayangan, posisi, dan kapital lirik bisa diatur; kata emosi dan kata aktif disorot.\r\n- Quotes sudut otomatis mengikuti tema lirik, bisa ditambah manual.\r\n- Judul pembuka, garis progres, zoom chorus, tombol acak gaya, dan banyak gaya teks baru."
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.4/ZipLyrics-Studio-Setup-v1.4.4.exe",
+  "catatan": "ZipLyrics-Studio v1.4.4\r\n- 11 template ZLS Motion baru grup Reel: Kinetik Hitam, Kutipan Kinetik, Visualizer Audio, Partikel Cahaya, Kota Malam Neon, Berkas Kasus, Ruang Liminal, Kertas Gunting, Zine Tinta, Papan Kapur, Orang Lidi.\r\n- Ornamen prosedural tiap template tampil sama di pratinjau dan ekspor.",
+  "versi": "1.4.4"
 }

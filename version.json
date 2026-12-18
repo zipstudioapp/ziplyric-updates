@@ -1,5 +1,5 @@
 {
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.4/ZipLyrics-Studio-Setup-v1.4.4.exe",
-  "catatan": "ZipLyrics-Studio v1.4.4\r\n- 11 template ZLS Motion baru grup Reel: Kinetik Hitam, Kutipan Kinetik, Visualizer Audio, Partikel Cahaya, Kota Malam Neon, Berkas Kasus, Ruang Liminal, Kertas Gunting, Zine Tinta, Papan Kapur, Orang Lidi.\r\n- Ornamen prosedural tiap template tampil sama di pratinjau dan ekspor.",
-  "versi": "1.4.4"
+  "versi": "1.4.5",
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.5/ZipLyrics-Studio-Setup-v1.4.5.exe",
+  "catatan": "ZipLyrics-Studio v1.4.5\r\n- Template scene & background: kategori + scroll internal, panel ringkas.\r\n- Kereta Stasiun Perpisahan berangkat normal berbasis waktu.\r\n- Tulis tangan di kaca berembun lebih jernih dan natural.\r\n- Partikel putih visualizer kini tampil juga di hasil ekspor."
 }

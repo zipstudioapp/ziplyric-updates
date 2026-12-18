@@ -1,5 +1,5 @@
 {
-  "versi": "1.4.5",
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.5/ZipLyrics-Studio-Setup-v1.4.5.exe",
-  "catatan": "ZipLyrics-Studio v1.4.5\r\n- Template scene & background: kategori + scroll internal, panel ringkas.\r\n- Kereta Stasiun Perpisahan berangkat normal berbasis waktu.\r\n- Tulis tangan di kaca berembun lebih jernih dan natural.\r\n- Partikel putih visualizer kini tampil juga di hasil ekspor."
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.6/ZipLyrics-Studio-Setup-v1.4.6.exe",
+  "versi": "1.4.6",
+  "catatan": "ZipLyrics-Studio v1.4.6\r\n- Orang Lidi gerak sendi smooth, kepala bulat putih, bulan sabit, hujan dan payung.\r\n- Template Scrapbook baru: model Cewek, Cowok, atau Tanpa Model; mulut model mengikuti lirik.\r\n- Badge New ! di efek baru, hilang setelah efeknya diklik."
 }

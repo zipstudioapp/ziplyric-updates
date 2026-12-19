@@ -1,5 +1,5 @@
 {
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.8/ZipLyrics-Studio-Setup-v1.4.8.exe",
-  "versi": "1.4.8",
-  "catatan": "ZipLyrics-Studio v1.4.8\r\n- Scrapbook: model chibi baru Cewek dan Cowok, mulut bergerak mengikuti lirik, atau Tanpa Model.\r\n- Lirik stiker Scrapbook tidak lagi terpotong di tepi frame."
+  "versi": "1.4.9",
+  "catatan": "ZipLyrics-Studio v1.4.9\r\n- Menu baru Scrapbook di bawah ZLS Motion: model chibi Cewek/Cowok/Duet/Tanpa Model, 5 pose, pilihan outfit, mulut bergerak mengikuti lirik.\r\n- Lirik stiker acak mengelilingi model, sebagian di belakang model, dekorasi scrapbook lengkap, 5 tema kertas, slot foto polaroid.\r\n- Model bisa diseret dan di-zoom di preview; ekspor video bisa Full Song, ikuti Mode Cut, atau atur waktu sendiri.\r\n- Ekspor thumbnail, cover album 1:1, poster lirik, GIF chorus, dan stiker WhatsApp dari Scrapbook.",
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.9/ZipLyrics-Studio-Setup-v1.4.9.exe"
 }

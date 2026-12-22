@@ -1,5 +1,5 @@
 {
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.13/ZipLyrics-Studio-Setup-v1.4.13.exe",
-  "catatan": "ZipLyrics-Studio v1.4.13\r\n- Baru: template ZLS Motion bergerak: Chibi Jalan Santai, Gitar Bulan, Kucing Atap, Kereta Nyender Cewek & Cowok, Payung Hujan, Burung Surat, Perahu Bintang, Sepeda Sore.\r\n- Scrapbook: pose baru model manusia (ngopi berasap, pegang papan berteks sendiri, jalan, jurnal), outfit semua pose, model personal lengkap mulut/kedip, toggle Mulut Gerak, outline model tipis rapi, model auto pas di semua rasio.\r\n- Pratinjau Motion, Scrapbook & Story Player mengikuti rasio video (9:16, 4:5, 1:1, 16:9).\r\n- Perbaikan: wajah/mulut/kedip model, label model, badge New, galeri Background, tanda ceklist pilihan, grid Semua lengkap.\r\n- Tampilan: tanpa title bar putih Windows, tombol jendela di samping badge lisensi, path tidak tampil di header.",
-  "versi": "1.4.13"
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.14/ZipLyrics-Studio-Setup-v1.4.14.exe",
+  "catatan": "ZipLyrics-Studio v1.4.14\r\n- Perbaikan: pratinjau Story Player bergerak mengalir langsung tanpa render.\r\n- Perbaikan: lirik ZLS Motion tampil di posisi lagu mana pun, tanpa perlu Acak.\r\n- Scrapbook model personal: line putih menjorok dibersihkan, rambut outfit lain utuh tidak kepotong, mulut duduk flanel simetris di tengah.\r\n- Gerakan mulut pratinjau kini ikut timing kata aktif persis hasil ekspor: jeda antar-kata mulut tutup.",
+  "versi": "1.4.14"
 }

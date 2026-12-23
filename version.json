@@ -1,5 +1,5 @@
 {
-  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.14/ZipLyrics-Studio-Setup-v1.4.14.exe",
-  "catatan": "ZipLyrics-Studio v1.4.14\r\n- Perbaikan: pratinjau Story Player bergerak mengalir langsung tanpa render.\r\n- Perbaikan: lirik ZLS Motion tampil di posisi lagu mana pun, tanpa perlu Acak.\r\n- Scrapbook model personal: line putih menjorok dibersihkan, rambut outfit lain utuh tidak kepotong, mulut duduk flanel simetris di tengah.\r\n- Gerakan mulut pratinjau kini ikut timing kata aktif persis hasil ekspor: jeda antar-kata mulut tutup.",
-  "versi": "1.4.14"
+  "versi": "1.4.15",
+  "catatan": "ZipLyrics-Studio v1.4.15\r\n- Hati Tombol Like kini bergerak mulus.\r\n- Running Text: pilihan waktu tampil — sepanjang lagu, di awal, di akhir, atau rentang sendiri.\r\n- Render lebih cepat, dan persiapan render sebelumnya dipakai ulang (cache) supaya render berikutnya makin ngebut.\r\n- Zona aman pratinjau: lihat area yang tertutup tombol aplikasi sebelum ekspor.\r\n- Perkiraan waktu render tampil sebelum mulai (perkiraan, hasil bisa beda tergantung komputer).\r\n- Template proyek: simpan pengaturan favorit, pakai lagi sekali klik.\r\n- Render Draft Cepat 480p/720p buat cek hasil tanpa menunggu render penuh.\r\n- Thumbnail otomatis dari judul lagu dan background.\r\n- Cek sebelum render: masalah seperti file hilang ketahuan duluan.\r\n- Hook 3 detik: teks pembuka besar di awal video biar penonton berhenti scroll.\r\n- Klip Shorts sekali klik: potongan chorus jadi video vertikal 9:16 siap upload.",
+  "url": "https://github.com/zipstudioapp/ziplyric-updates/releases/download/v1.4.15/ZipLyrics-Studio-Setup-v1.4.15.exe"
 }
